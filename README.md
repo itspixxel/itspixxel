@@ -7,11 +7,11 @@
 <br/>
 <br/>
 
-<img align="right" height="250" width="400" alt="GIF" src="https://github-readme-stats.vercel.app/api?username=itspixxel&show_icons=true&theme=radical"/>
+<img align="right" height="250" width="400" alt="GIF" src="https://github-stats-extended.vercel.app/api?username=itspixxel&show_icons=true&include_all_commits=true&theme=material-palenight"/>
 
-- 🌱 I'm currently learning **Computer Games Development** at Staffordshire University
+- 🌱 I'm a Graduate in **Computer Games Development** from the **University of Staffordshire**
 - 🎮 I specialize in **Gameplay Mechanics Programming**
-- 💬 You can reach me on Discord **@itspixxel** | LinkedIn **@itspixxel** | Twitter: **@itsapixxel** | Email: **itsapixxel@gmail.com**
+- 💬 You can reach me on LinkedIn **@itspixxel** | Email: **itsapixxel@gmail.com**
 - 😄 Pronouns : **They/Them**
 - 📖 Portfolio : https://itspixxel.github.io
 
