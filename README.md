@@ -31,7 +31,7 @@
 | [**Lumina**](https://github.com/itspixxel/Lumina) | A modern screenshot and screen-recording tool for Windows with a non-destructive markup editor. | C# · .NET |
 | [**Rally**](https://github.com/itspixxel/Rally) | Desktop app that pulls in your Steam/Epic libraries and picks what to play next. | Rust · Tauri |
 | [**Kepler**](https://github.com/itspixxel/Kepler) | A solar system simulation written from scratch. | C++ · OpenGL |
-| [**CritterCove**](https://github.com/itspixxel/CritterCove) | A cozy critter ranch game. | UE5 · C++ |
+| [**On The Way**](https://github.com/itspixxel/MGD_OnTheWay_v4) | A tile-based puzzle game for mobile. | Unity · C# |
 
 More case studies, videos and write-ups live on [**my portfolio**](https://itspixxel.github.io).
 
