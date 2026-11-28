@@ -20,7 +20,7 @@
 - 🌊 I like problems like *how does a creature find its footing?* and *what makes water feel like water?*
 - 🎓 BSc (Hons) Computer Games Development, University of Staffordshire.
 - 💼 Open to full-time **technical art**, **VFX**, **tools** and **gameplay programming** roles.
-- 🏳️ Pronouns: they/them
+- 💬 Pronouns: they/them
 
 ### Featured work
 
