@@ -9,7 +9,7 @@
   <a href="https://itspixxel.github.io"><img src="https://img.shields.io/badge/Portfolio-itspixxel.github.io-8b5cf6?style=flat-square" alt="Portfolio"></a>
   <a href="https://www.linkedin.com/in/itspixxel"><img src="https://img.shields.io/badge/LinkedIn-itspixxel-0a66c2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://www.artstation.com/itspixxel"><img src="https://img.shields.io/badge/ArtStation-itspixxel-13aff0?style=flat-square&logo=artstation&logoColor=white" alt="ArtStation"></a>
-  <a href="mailto:2102sarthak@gmail.com"><img src="https://img.shields.io/badge/Email-itsapixxel%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="mailto:2102sarthak@gmail.com"><img src="https://img.shields.io/badge/Email-2102sarthak%40gmail.com-ea4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
 ---
